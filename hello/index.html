@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gia Han</title>
+<meta name="description" content="Trieu Ngoc Gia Han, Grade 12, Ho Chi Minh City. Product design, community programmes and research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF8F4;--ink:#16181D;--ink-2:#5C5F66;--rule:#E4E0D8;--accent:#C2410C;
+  --serif:"Fraunces",Georgia,serif;--sans:"Be Vietnam Pro",system-ui,sans-serif;
+  --col:38rem;--gutter:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 1.02rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+p,li{text-wrap:pretty}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.22em;text-decoration-thickness:1px;transition:text-decoration-color .2s,color .2s}
+a:hover,a:focus-visible{color:var(--accent);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:14px var(--gutter);background:rgba(250,248,244,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.top__name{font:500 1rem var(--sans);text-decoration:none}
+.top nav{display:flex;gap:clamp(.9rem,2.5vw,1.6rem);font-size:.92rem}
+.top nav a{text-decoration:none;color:var(--ink-2)}
+.top nav a:hover{color:var(--accent)}
+
+/* three photos of the work */
+.hero{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;height:min(62vh,560px)}
+.hero figure{margin:0;overflow:hidden;background:#E9E4DA}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85);transition:filter .4s}
+.hero figure:hover img{filter:saturate(1)}
+@media(max-width:699px){
+  .hero{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;height:58vh;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .hero::-webkit-scrollbar{display:none}
+  .hero figure{scroll-snap-align:start}
+}
+
+main{max-width:calc(var(--col) + 2 * var(--gutter));margin:0 auto;padding:0 var(--gutter)}
+section{padding:clamp(2.4rem,6vw,3.6rem) 0 0}
+h1{margin:clamp(2.4rem,6vw,3.6rem) 0 0;font:400 clamp(2rem,5vw,2.6rem)/1.1 var(--serif);letter-spacing:-.02em}
+.intro p{margin:.9rem 0 0;color:var(--ink)}
+.intro p:first-of-type{margin-top:1.2rem}
+h2{margin:0 0 1rem;font:500 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+
+/* numbered lines: one thing each */
+.list{list-style:none;margin:0;padding:0;counter-reset:n}
+.list li{counter-increment:n;display:grid;grid-template-columns:2.2rem minmax(0,1fr);padding:.75rem 0;border-top:1px solid var(--rule)}
+.list li:last-child{border-bottom:1px solid var(--rule)}
+.list li::before{content:counter(n,decimal-leading-zero);font:400 .8rem/1.9 var(--sans);color:var(--accent)}
+.list--plain li::before{content:"";}
+.list small{display:block;margin-top:.15rem;font-size:.86rem;color:var(--ink-2)}
+
+.links{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;margin:0;padding:0;list-style:none}
+footer{max-width:calc(var(--col) + 2 * var(--gutter));margin:0 auto;padding:clamp(3rem,8vw,5rem) var(--gutter) 2.5rem;font-size:.82rem;color:var(--ink-2)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="top__name" href="#">Gia Han</a>
+  <nav aria-label="Sections">
+    <a href="#now">work</a>
+    <a href="#honours">honours</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <figure><img src="../img/nm-1.jpg" alt="Gia Han leaning in to talk with a child at a Dream Strokes art session, crayons on the table." width="1200" height="1600"></figure>
+  <figure><img src="../img/about-portrait.jpg" alt="Gia Han in her school uniform, smiling and holding up a pink crayon." loading="lazy"></figure>
+  <figure><img src="../img/art-chemistry.jpg" alt="Chemistry, one of Gia Han's acrylic paintings: two figures reaching toward each other among branching neurons." loading="lazy" width="627" height="942"></figure>
+</div>
+
+<main>
+  <h1>Hi, I’m Gia Han.</h1>
+  <div class="intro">
+    <p>I’m in Grade 12 at Trung Vuong High School in Ho Chi Minh City. I design products, run community programmes and do research on how people express&nbsp;themselves.</p>
+    <p>Most of it comes back to one question: what makes it easier for people&nbsp;to&nbsp;take&nbsp;part?</p>
+    <p>I’ve been drawing since I was five, and I was class president twelve years&nbsp;in&nbsp;a&nbsp;row.</p>
+  </div>
+
+  <section id="now" aria-labelledby="now-h">
+    <h2 id="now-h">What I’m up to</h2>
+    <ol class="list">
+      <li><span>Founder of <a href="https://netmoproject.page" target="_blank" rel="noopener">Dream Strokes ↗</a>, arts-based emotional learning for children in shelters and older adults in care homes. A team of 25 across 6 cities and provinces.</span></li>
+      <li><span>Founder and product designer of <a href="https://contextuary.app" target="_blank" rel="noopener">Contextuary ↗</a>, SAT vocabulary in context. 500+ registered users. Figma and React.</span></li>
+      <li><span>Co-founder and UI/UX designer of <a href="../#/work/tech/together">Together!</a>, a shared journal used by Dream Strokes and 20+ other projects.</span></li>
+      <li><span>R&amp;D intern at <a href="../#/work/research/brain-life">Brain-Life</a>, processing EEG recordings in Python.</span></li>
+      <li><span>R&amp;D at <a href="../#/work/research/teencare">TeenCare</a>, remote. Interviews, weekly pain-point analysis and UI/UX for a teen mental-health product.</span></li>
+      <li><span>First author of <a href="../#/work/research/ai-art">a study with 68 young adults</a> comparing art-making and AI-guided dialogue, under review at the National High School Journal of Science.</span></li>
+    </ol>
+  </section>
+
+  <section id="honours" aria-labelledby="honours-h">
+    <h2 id="honours-h">Honours</h2>
+    <ol class="list">
+      <li><span>International Psychology Olympiad<small>Silver Award · 1st in Asia · Top 15 global</small></span></li>
+      <li><span>IMOCSEA<small>Gold Medal · Top 3 in Vietnam</small></span></li>
+      <li><span>RAIS Essay Competition<small>Top 2 of about 450</small></span></li>
+      <li><span>Ho Chi Minh City Youth Creativity Contest<small>Second Prize · Feel-it! emotion cards</small></span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="make-h">
+    <h2 id="make-h">What I like to make</h2>
+    <p>I paint in acrylic and ink, shoot and colour-grade photos, and write and direct short films. They all hang in <a href="../#/exhibition">my exhibition</a>.</p>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Say hi</h2>
+    <ul class="links">
+      <li><a href="mailto:trieungocgiahan@gmail.com">trieungocgiahan@gmail.com</a></li>
+      <li><a href="https://drive.google.com/file/d/1cvthqU3LzeiFmJvqFIp3UcGy-D-XMIaC/view?usp=drivesdk" target="_blank" rel="noopener">CV (PDF) ↗</a></li>
+      <li><a href="../">The full story</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>© 2026 Gia Han</footer>
+</body>
+</html>
