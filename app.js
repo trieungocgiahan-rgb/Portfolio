@@ -919,7 +919,7 @@ const ROOMS={
     lede:"An arts-based emotional-learning programme I founded for children in shelters and older adults in care homes. It started at one workshop table and grew into an ecosystem: planned sessions, public events, things we make, partners and sponsors, and a team of 25 across Vietnam.",
     k:"nm-lead",ghost:"a session in progress"}],
   ["glance",{role:"Founder and Project Director",team:"25 members in 4 departments, across 6 cities and provinces",when:"Apr 2025 to now",
-    results:["50 workshops for ~200 children in 6 shelters and 22 older adults in 2 care homes","1,700+ people at three OPEN events","~VND 75M in net proceeds, reinvested in the project","Second Prize, Ho Chi Minh City Youth Creativity Contest, for the Feel-it! cards"],
+    results:["Creative sessions for children in shelters and older adults in care homes","1,700+ people at three OPEN events","Net proceeds reinvested in the project","Second Prize, Ho Chi Minh City Youth Creativity Contest, for the Feel-it! cards"],
     links:[{href:"https://netmoproject.page",label:"netmoproject.page"},{href:NETMO_FACEBOOK,label:"Facebook page"}]}],
   ["kicker","The ecosystem · eight parts around one project"],
   ["para","Dream Strokes grew in several directions at once, so here they are on one ring. Each part opens its chapter below."],
@@ -1059,9 +1059,9 @@ const ROOMS={
   ["chapter",{n:"08",id:"impact",t:"How it adds up",p:"What goes in, what we do, who it reaches, and what changes.",skills:["Impact measurement","Fundraising"]}],
   ["impact",{k:"Since April 2025",cols:[
       {h:"What goes in",items:[{b:"25",s:"members in 6 cities and provinces"},{b:"6",s:"partners and sponsors"}]},
-      {h:"What we do",items:[{b:"50",s:"workshops"},{b:"3",s:"OPEN programmes"},{b:"4",s:"things we make"}]},
-      {h:"Who it reaches",items:[{b:"~200",s:"children in 6 shelters"},{b:"22",s:"older adults in 2 care homes"},{b:"1,700+",s:"people at OPEN events"}]},
-      {h:"What changes",items:[{b:"60→85%",s:"active participation"},{b:"23 of 24",s:"children in Hanoi naming their emotions"},{b:"~VND 75M",s:"net proceeds, reinvested"}]}
+      {h:"What we do",items:[{b:"3",s:"OPEN programmes"},{b:"4",s:"things we make"}]},
+      {h:"Who it reaches",items:[{b:"22",s:"older adults in 2 care homes"},{b:"1,700+",s:"people at OPEN events"}]},
+      {h:"What changes",items:[{b:"60→85%",s:"active participation"},{b:"23 of 24",s:"children in Hanoi naming their emotions"}]}
     ],p:"The money pays for materials, sessions and the next season.",
     fig:{k:"nm-4",ratio:"3/2",ghost:"the end of a session",cap:"The end of a session: everyone holding up what they made."}}],
   ["follow",{logo:"img/dream-strokes-logo.jpg",h:"Follow the journey",p:"Dream Strokes is still growing. New sessions, events and artwork go up on our website and our Facebook page.",
@@ -1114,7 +1114,7 @@ const ROOMS={
     {num:"01",c:"var(--pink)",h:"Create together",why:"Music and sketching give everyone the same task at the same time, so no one has to speak first.",
       events:[
         {k:"ev-solsound",ghost:"Sol Sound, the stage",meta:"Dream Strokes · music concert",name:"Sol Sound",p:"Part of Dream Strokes OPEN, which I lead as project director. The full story of the night is in the Dream Strokes room.",fact:"400+ tickets",event:"sol-sound"},
-        {k:"ev-tours",ghost:"a sketch tour in the city",meta:"Founder and Program Organizer · summers 2025 and 2026",name:"Photography & Sketch Tours",p:"Walks through Ho Chi Minh City where locals and international visitors photograph and sketch the same streets side by side, from landmarks to hidden spots our members love.",fact:"70+ participants"}
+        {k:"ev-tours",ghost:"a sketch tour in the city",meta:"Founder and Program Organizer · summers 2025 and 2026",name:"Photography & Sketch Tours",p:"Walks through Ho Chi Minh City where locals and international visitors photograph and sketch the same streets side by side, from landmarks to hidden spots our members love."}
       ]},
     {num:"02",c:"var(--orange)",h:"Cheer for the same thing",why:"Football is a way to express yourself too, on the pitch and in the stands. Cheering for the same team gives strangers something in common.",
       events:[
